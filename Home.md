@@ -18,6 +18,8 @@ FRUSTRATIONS：His physical illness made it difficult for him to study for long
 
 CHALLENGES AND OBSTACLES：The difficulty of studying the field of mathematics
 
+
+
 Timothy Donald Cook
 PERSONA PHOTO
 
