@@ -39,3 +39,13 @@ CHALLENGES AND OBSTACLES:Decline in demand for iPhone in China
 FRUSTRATIONS:On November 6, 2020, Cook was accused of concealing a decline in iPhone demand in China, causing investors to lose billions of dollars. Shareholders will initiate a class action lawsuit against Apple on Wednesday.
 
 
+|      Tasks          |      Description                    |Resource name                      | Amount of resource required in (hours) or (number of items)  |   Cost  |
+|----------------|-------------------------------|-----------------------------|------|------|
+|Start|Planning – prepare meeting          |Team members meeting (workshop)|4 hours|0|
+|Master what you already have     |Design a app        |Laptop            |4 Laptop|1x8000$ = 8000$|
+Find any gaps        |About creating app content|Some online courses|1 lessons|1x200$=200|
+|Take action to fill those gaps|Complete these courses|Refer to the third course|10 hours|500$|
+|Total||||8700$ NZ|
+
+
+
