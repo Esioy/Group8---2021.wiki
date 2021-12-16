@@ -1,5 +1,20 @@
 Welcome to the Group8---2021 wiki!
+## Introduction
+This is our agile project, our group is group(no.5)
+* Jovial(Jiahui Shi)
+* Johnson(Yi Zhou)
+* Poul(Baolun Chu)
+* Tony(Yitao Yang)
 
+## Stakeholder register
+|  name   | title | role  | power | interest |requirements|communication|
+|---------|-------|-------|-------|----------|----------|----------|
+|Johnson |CEO    |Sponsor| H     |H   |Responsible for managing the personnel relationship adjustment of the team to make the team more united|Wechat
+| Jovial |Department Manager||L|H|Responsible for the formulation and decision-making of major business policies and strategic objectives of the company| Wechat
+|Poul|Vise CEO|AE|H|L|Have strong ability to help CEO make decisions or improve decisions|Wechat
+|Tony| Accountant|Developer | L| L|Responsible for the calculation of project resources and funds |Wechat|
+
+## Persona
 Rene Descartes
 
 QUOTATION:
@@ -38,7 +53,7 @@ CHALLENGES AND OBSTACLES:Decline in demand for iPhone in China
 
 FRUSTRATIONS:On November 6, 2020, Cook was accused of concealing a decline in iPhone demand in China, causing investors to lose billions of dollars. Shareholders will initiate a class action lawsuit against Apple on Wednesday.
 
-
+## Resource list
 |      Tasks          |      Description                    |Resource name                      | Amount of resource required in (hours) or (number of items)  |   Cost  |
 |----------------|-------------------------------|-----------------------------|------|------|
 |Start|Planning – prepare meeting          |Team members meeting (workshop)|4 hours|0|
@@ -47,7 +62,7 @@ Find any gaps        |About creating app content|Some online courses|1 lessons|1
 |Take action to fill those gaps|Complete these courses|Refer to the third course|10 hours|500$|
 |Total||||8700$ NZ|
 
-
+##  Risk register
 |    **ID**         |**Date raised**|      **Risk description**                   |**Likelihood of the risk occurring**                     |**Impact if the risk occurs** |  **Severity**_Rating based on impact & likelihood._  |**Owner**_Person who will manage the risk._|**Mitigating action**_Actions to mitigate the risk e.g. reduce the likelihood._|**Status**|
 |----------------|-------------------------------|-----------------------------|------|------|---|-----|---|---|
 |1|[25-10-2021]        |Unrealistic timetables and budgets|Low|Low|Medium|Accountant|Design cost; Incremental development; Detailed multi-source cost and schedule estimates|Open||
@@ -66,6 +81,20 @@ High>8-10
 Low>6-7
 
 Reference: Excelonist (n.d.) PM template. htttp://www.Excelonist.com. 
+## UAT
+|When: 16/12/2021 09:00 AM| |Who: Myname|Application: ParkMate||
+|------|-----|-----|------|-----|
+|Note: please make sure you fill all information related to your project below and convert/include link to Wiki Or readme.md (GitHub)
+|ID|Scenario Title|Scenario Title|Scenario|Remarks|------|-----|-----|------|-----|
+|1| Startup page |filed|Program startup, when Parkmate app launched will quite fast back |The time and the banner looks a bit confusing as there are two times given|
+|2|Startup page notification|Pass|When the app is running, a notification will pop-up asking users for permission. |The notification is clearly shown on the mobile app, asking whether users can accept to share their location or not. |
+|3|Link operation|pass|When we click the link, we can quickly load the content of the web page|
+|4|Picture loading|pass|When the app is running, Although the loading of the diagram was a little slow, it was finally loaded|
+## Meeting reports
+
+## Gant chart
+
+##  User Acceptance Test Results template
 
 
 
