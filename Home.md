@@ -90,9 +90,21 @@ Reference: Excelonist (n.d.) PM template. htttp://www.Excelonist.com.
 |2|Startup page notification|Pass|When the app is running, a notification will pop-up asking users for permission. |The notification is clearly shown on the mobile app, asking whether users can accept to share their location or not. |
 |3|Link operation|pass|When we click the link, we can quickly load the content of the web page|
 |4|Picture loading|pass|When the app is running, Although the loading of the diagram was a little slow, it was finally loaded|
+
+
 ## Meeting reports
 
+[lteration 1](https://easyupload.io/xw8vvp)
+
+[Iteration 2](https://easyupload.io/fgu208)
+
+[Iteration 3](https://easyupload.io/2t16gx)
+
+
 ## Gant chart
+
+[Gant chart](https://easyupload.io/slaqa5)
+
 
 ##  User Acceptance Test Results template
 
